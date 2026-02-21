@@ -1,0 +1,15 @@
+{
+  "name": "safenote",
+  "version": "1.0.0",
+  "description": "Secure self-destructing notes application",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "vite": "^6"
+  }
+}
